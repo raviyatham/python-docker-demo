@@ -19,5 +19,5 @@ steps:
 
 - task: CmdLine@2
   inputs:
-    script: 'docker run -d --name python-cont -p 1234:8000 myimage'
+    script: 'docker run -d --name python-container -p 1234:8000 myimage'
 
